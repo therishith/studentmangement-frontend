@@ -1,5 +1,5 @@
 import { useState } from "react";
-import StudentService from "../services/StudentService";
+import StudentService from "./studentservice";
 
 function StudentForm({ refresh }) {
   const [name, setName] = useState("");
