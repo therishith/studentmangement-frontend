@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:8080/api/students";
+const BASE_URL = import.meta.env.VITE_API_URL || "https://studentmangement-backend.onrender.com/api/students";
 
 class StudentService {
   getAllStudents() {
